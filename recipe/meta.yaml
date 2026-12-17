@@ -4,7 +4,7 @@
 
 package:
   name: r-pathfindr.data
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 1f3ec855a7383d9b8623878cee5de1b7437acd8ab0e8c663ef16ab8433ae9f25
 
 build:
-  number: 0
+  number: 1
 
   noarch: generic
 
